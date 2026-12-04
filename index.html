@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal CV</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1e293b;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            margin-bottom: 10px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            font-size: 18px;
+            max-width: 600px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background-color: #38bdf8;
+            color: #0f172a;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 60px 10%;
+        }
+
+        section h2 {
+            color: #38bdf8;
+            font-size: 30px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .card {
+            background-color: #1e293b;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border-left: 4px solid #38bdf8;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #38bdf8;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .skill {
+            background-color: #1e293b;
+            padding: 15px 25px;
+            border-radius: 8px;
+            border: 1px solid #38bdf8;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            margin: 10px;
+        }
+
+        footer {
+            background-color: #1e293b;
+            text-align: center;
+            padding: 20px;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+                font-size: 13px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            section {
+                padding: 40px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <h2>My Portfolio</h2>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <div class="hero">
+        <h1>Hello, I'm <span>Omar</span></h1>
+
+        <p>
+            Computer Science Student | Aspiring IT Professional |
+            Interested in Programming and Cybersecurity
+        </p>
+
+        <a href="#about" class="btn">Explore My CV</a>
+    </div>
+
+    <!-- About Me -->
+    <section id="about">
+        <h2>About Me</h2>
+
+        <div class="card">
+            <p>
+                I am a Computer Science student with a strong interest
+                in technology, programming, and cybersecurity.
+                I enjoy learning new technologies, solving technical
+                problems, and developing practical projects.
+
+                My goal is to improve my technical skills and gain
+                experience in the IT field.
+            </p>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <h2>Education</h2>
+
+        <div class="card">
+            <h3>Bachelor's Degree in Computer Science</h3>
+            <p>University: Egyptian Russian University</p>
+            <p>Department: Cyber security</p>
+            <p>Expected Graduation: 2027</p>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>Technical Skills</h2>
+
+        <div class="skills">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">Python</div>
+            <div class="skill">Java</div>
+            <div class="skill">C++</div>
+            <div class="skill">SQL</div>
+            <div class="skill">Networking</div>
+            <div class="skill">Cybersecurity</div>
+            <div class="skill">Linux</div>
+            <div class="skill">Problem Solving</div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="card">
+            <h3>1. MediBook Clinic Booking Platform</h3>
+            <p>
+                A clinic appointment booking platform that allows
+                patients to view doctors, check available time slots,
+                and manage appointments.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>2. Cybersecurity Lab Project</h3>
+            <p>
+                A cybersecurity environment designed to simulate
+                network attacks and monitor security events using
+                tools such as Kali Linux and Wazuh.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>3. Python Machine Learning Project</h3>
+            <p>
+                A machine learning project using Python and
+                TensorFlow to classify images and make predictions.
+            </p>
+        </div>
+    </section>
+
+    <!-- Courses -->
+    <section id="courses">
+        <h2>Courses & Interests</h2>
+
+        <div class="card">
+            <p>• Pentesting</p>
+            <p>• Computer Networks</p>
+            <p>• Introduction to Cybersecurity</p>
+            <p>• Python Programming</p>
+            <p>• SOC Engineer</p>
+            <p>• Operating Systems</p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+
+        <div class="card">
+            <p>Email: oelkolaly@gmail.com</p>
+            <p>Phone: +20 1010939533</p>
+            <p>Location: Egypt</p>           
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Omar | Personal CV Website</p>
+    </footer>
+
+</body>
+</html>
